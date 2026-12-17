@@ -10,6 +10,11 @@ I work directly with clients, from requirements and architecture through deliver
 - A real-estate brokerage CRM covering lead rotation, unit inventory, tiered commissions, broker plans, monthly targets and payroll runs. .NET 10, React 19, SQL Server, deployed through GitHub Actions.
 - A live nopCommerce storefront, sold and delivered end to end (Horology, below).
 
+**📌 Before that**
+
+- Software developer during military service, 2025 to 2026: React and Node.js tools that replaced paper document handling, around 100 documents a day reviewed on screen.
+- Customer service at Teleperformance, 2024 to 2025: ranked first in a month on Meta support accounts for most cases handled and fewest resolution errors.
+
 **🚀 Flagship projects**
 
 - **[Horology](https://github.com/AlaaEbrahim0/custom-nop)**: a bilingual (English and Arabic, right to left) watch storefront on nopCommerce 5.00.2 and .NET 10. One custom theme, hand-written token-based CSS with no build step, dark and light modes, a Docker dev stack and a CI pipeline that deploys the store. Live: [custom-nop.runasp.net](https://custom-nop.runasp.net/)
